@@ -1,0 +1,75 @@
+# Mohammad Fawzi Asad (Mohammad Asad)
+
+> Mohammad Fawzi Asad is a full-stack software engineer in Dubai, UAE, with experience in Saudi Arabia and Jordan, building apps with Spring Boot, React/Next.js and AI.
+
+## About
+
+I'm Mohammad Fawzi Asad, a full-stack software engineer based in Dubai, UAE, with nearly two years of production experience. At Innovative Digital Solutions (iDS) in Riyadh, working remotely, I build Tiraz, a live AI interior-design platform, from its product data pipeline to payments and sign-in. Before that, at Gauge Solutions in Amman, Jordan, I worked on a production ERP, from Kafka integrations to faster PostgreSQL queries. I care about clean APIs, reliable systems and shipping things people actually use. I graduated in Software Engineering from Jordan University of Science and Technology with a 3.99 GPA.
+
+## Experience
+
+### Innovative Digital Solutions (iDS) — Software Engineer
+Riyadh (Remote) | Aug 2026 — Present
+- Develop features for Tiraz, an Arabic-first AI interior-design platform, across the Spring Boot backend, React/TypeScript frontend and Python AI service as part of a product team.
+- Built the product data pipeline that ingests, normalises and classifies 40,000+ products from five Saudi furniture retailers, powering room-size-aware furniture selection for AI room designs.
+- Optimised product-selection PostgreSQL queries, making item selection 45% faster in production.
+- Built a provider-agnostic payment module with a gateway interface and factory, integrating Tap and RevenueCat with credit-based billing, so new providers plug in without changing core logic.
+- Built an extensible authentication module with Google, Apple and X sign-in and email OTP verification.
+- Delivered core features for Huntrix, an AI recruitment platform, including full Arabic/RTL localisation.
+- Containerised services with Docker and deployed to AWS (EC2, ECR) with GitHub Actions CI/CD.
+
+### Gauge Solutions — Software Engineer
+Amman | Feb 2025 — Aug 2026
+- Built and enhanced full-stack modules for a production ERP platform: inventory, user management, reporting, POS and e-commerce (React, Next.js, Spring Boot).
+- Integrated the ERP with a separate invoicing service through event-driven messaging with Kafka for reliable asynchronous data flow.
+- Designed RESTful APIs and optimised PostgreSQL queries, cutting response times by 25%.
+- Integrated an AI chatbot and Google Cloud Vision OCR into the ERP, automating document processing and enabling natural-language interactions within business workflows.
+- Containerised services with Docker and automated CI/CD with Jenkins, cutting deployment time by 30% and minimising manual release errors.
+
+### Correlation One — Advanced Data Analytics Training Program
+Remote | Oct 2024 — Feb 2025
+- Built regression models and statistical analyses with SQL and Python, driving up to 20% growth in customer acquisition.
+- Automated data workflows with Pandas and Excel, reducing preparation time by 40%.
+
+## Projects
+
+### Tiraz — AI interior design platform
+- [Live site](https://tiraz.sa)
+- Product data pipeline in Python that ingests, normalises and classifies 40,000+ products from five major Saudi furniture retailers, with retries, circuit breakers and automated failure reports.
+- Room-size-aware furniture selection that fits products to a room's floor area, style and colour, powering the AI room designs, with product-selection queries made 45% faster in production.
+- React/TypeScript design flow (photo upload, room measurement, redesign) and an admin panel for credits and design analytics on a Spring Boot backend.
+- Provider-agnostic payment module integrating Tap and RevenueCat with credit-based billing, and sign-in with Google, Apple and X plus email OTP verification.
+- Docker on AWS (EC2, ECR) with GitHub Actions CI/CD.
+
+### Huntrix — AI recruitment assistant
+- [Live site](https://huntrixai.com)
+- AI-assisted candidate search that turns a hiring brief into a shortlist.
+- Executive search with contact enrichment from external data providers.
+- Subscription plans with usage-based quotas.
+- Full Arabic/RTL localisation.
+
+### Matjari — E-commerce marketplace
+- [Repository](https://github.com/mhmdfk/matjari)
+- Secure backend services for listings, authentication and orders (Node.js, PostgreSQL).
+- AI image-based product search with the Azure Vision API.
+- Real-time chat between buyers and sellers.
+
+## Skills
+
+- Languages: Java, Python, JavaScript, TypeScript
+- Web: Spring Boot, React, Next.js, Node.js, FastAPI, HTML, CSS, PostgreSQL, Oracle
+- DevOps & Tools: Git, Jenkins, GitHub Actions, AWS, Docker, Kafka, Microservices, REST APIs, Postman, Testing
+
+## Education
+
+B.Sc. Software Engineering — Jordan University of Science and Technology
+
+Oct 2021 — Jun 2025 | GPA 3.99 / 4.0
+
+## Contact
+
+- [Website](https://mhmdfk.github.io/)
+- [Email](mailto:mfaaak@hotmail.com)
+- [GitHub](https://github.com/mhmdfk)
+- [LinkedIn](https://www.linkedin.com/in/mohammad-fawzi-asad-/)
+- [CV](https://mhmdfk.github.io/Mohammad_Asad_CV.pdf)
